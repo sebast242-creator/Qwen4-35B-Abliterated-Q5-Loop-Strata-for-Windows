@@ -6,7 +6,7 @@
 
 Choose three-pass reasoning with IQ4_XS Loop, or a higher-bit quantization with Q5_K_XL in standard mode. Both kits prepare a local server for Strata Chat, ShaetherLm or another compatible client.
 
-**[View both model kits on GitHub](https://github.com/sebast242-creator/ShaetherLm/releases/tag/v1.4.3)**
+**[View both model kits on GitHub](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.5.0)**
 
 </div>
 
@@ -16,8 +16,8 @@ Choose three-pass reasoning with IQ4_XS Loop, or a higher-bit quantization with 
 
 | Kit v1.0 | Inference mode | Checksum |
 | --- | --- | --- |
-| **UD-IQ4_XS Loop** | **3 passes** with reasoning enabled; **1 pass** with reasoning disabled | [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4.3/ShaetherLm_Strata_Qwen4_35B_IQ4_XS_Loop_Windows_Kit_v1.0.zip.sha256) |
-| **UD-Q5_K_XL** | **Standard inference**, without the Loop adapter | [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4.3/ShaetherLm_Strata_Qwen4_35B_Q5_Windows_Kit_v1.0.zip.sha256) |
+| **UD-IQ4_XS Loop** | **3 passes** with reasoning enabled; **1 pass** with reasoning disabled | [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.5.0/ShaetherLm_Strata_Qwen4_35B_IQ4_XS_Loop_Windows_Kit_v1.0.zip.sha256) |
+| **UD-Q5_K_XL** | **Standard inference**, without the Loop adapter | [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.5.0/ShaetherLm_Strata_Qwen4_35B_Q5_Windows_Kit_v1.0.zip.sha256) |
 
 Both use **Unsloth’s standard Qwen4-35B-A3B weights** and Strata’s **text-only Qwen4 engine path**. The separate [SC117 Abliterated Loop kit](https://github.com/sebast242-creator/Qwen4-35B-A3B-Abliterated-UD-IQ4_XS-for-Strata-on-Windows) uses modified weights and a different runtime configuration.
 
