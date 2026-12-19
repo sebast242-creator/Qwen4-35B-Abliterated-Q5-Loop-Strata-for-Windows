@@ -1,4 +1,4 @@
-# Qwen4 35B · Abliterated UD-Q5_K_XL Loop for Strata on Windows
+# Qwen4 35B · Abliterated UD-Q5_K_XL Loop | ShaetherLm Kit for Strata on Windows
 
 Run SC117’s Qwen4-35B-A3B Abliterated UD-Q5_K_XL locally with **Strata 0.2.34** and the **Loop** adapter. Windows kit v1.0 uses the CUDA 13 q4-lite engine and Control 0.1.84.
 
