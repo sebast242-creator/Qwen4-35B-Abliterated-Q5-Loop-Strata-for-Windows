@@ -1,10 +1,18 @@
 # Qwen4 35B · Abliterated UD-Q5_K_XL Loop for Strata on Windows
 
-Run SC117’s Qwen4-35B-A3B Abliterated UD-Q5_K_XL locally with **Strata 0.2.34** and the **Loop ×3** adapter. Windows kit v1.0 uses the CUDA 13 q4-lite engine and Control 0.1.84.
+Run SC117’s Qwen4-35B-A3B Abliterated UD-Q5_K_XL locally with **Strata 0.2.34** and the **Loop** adapter. Windows kit v1.0 uses the CUDA 13 q4-lite engine and Control 0.1.84.
 
 **[Get the Windows kit from the ShaetherLm 1.6.1 release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.1)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.1/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.0.zip.sha)
 
 In the release assets, select `ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.0.zip`. The ZIP contains the installer, launcher, Loop adapter and expert profile. The installer downloads Strata and the GGUF shards separately and verifies their checksums.
+
+## RTX 5070 Ti test: 127K context · XHigh · Loop ×2
+
+On an RTX 5070 Ti (16 GB VRAM) with 32 GB RAM, Sébast242 tested the Q5 model with **126,976 tokens of configured context**, **XHigh** reasoning and **Loop ×2 (T=2)**. In the capture, the live request shows **88,555 tokens in context** and Strata reports **58.1 tokens/s average generation speed** for the run.
+
+Sébast242 preferred ×2 for this model: ×3 sometimes led to overthinking and repetition. This is a local test, not a full-window stability claim or a change to the kit defaults.
+
+[<img src="console%20qwen4%20q5%20Abliterated%20Loop%20%28set%20x2%2C%20xhigh%2C%20127k%20ctxt%29%20%20.png" width="760" alt="Strata Console showing Loop T=2, 88,555 of 126,976 context tokens and a 58.1 tokens/s run average">](console%20qwen4%20q5%20Abliterated%20Loop%20%28set%20x2%2C%20xhigh%2C%20127k%20ctxt%29%20%20.png)
 
 ## Quick start
 
@@ -20,7 +28,7 @@ In the release assets, select `ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5
 | Performance (default) | 90,112 tokens | The experimental profile tested locally on an RTX 5070 Ti (16 GB VRAM), 32 GB RAM and SSD. A run logged over 25K input tokens; this is not a full-window stability claim. |
 | Compatible | 8,192 tokens | More VRAM headroom and no fixed resident expert budget. If the default fails, stop Strata and run `INSTALL.cmd -Profile Compatible`, then `START.cmd`. |
 
-Thinking uses Loop ×3; non-thinking normally uses one pass. Check `q5.engine.log` for startup and inference diagnostics.
+With the shipped kit settings, Thinking uses Loop ×3; non-thinking normally uses one pass. Check `q5.engine.log` for startup and inference diagnostics.
 
 ### Upstream
 
