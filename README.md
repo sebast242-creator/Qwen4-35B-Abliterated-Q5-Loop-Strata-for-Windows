@@ -2,9 +2,9 @@
 
 Run SC117's Qwen4-35B-A3B Abliterated UD-Q5_K_XL locally with the **Loop** adapter. Windows kit **v1.1** uses **Control 0.1.87** from **Strata 0.2.36** and the unchanged **CUDA 13 q4-lite engine 0.1.84**.
 
-**[Get the Windows kit v1.1 from the ShaetherLm 1.6.2 release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.2)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.2/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.1.zip.sha)
+**[Get the Windows kit v1.1 from the ShaetherLm 1.6.3 release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.3)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.3/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.1.zip.sha)
 
-The Windows app is separate: [Download ShaetherLm 1.6.3](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.2/ShaetherLm.1.6.3.exe).
+The Windows app is separate: [Download ShaetherLm 1.6.3](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.3/ShaetherLm.1.6.3.exe).
 
 In the release assets, select `ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.1.zip`. The ZIP contains the installer, launcher, Loop adapter and expert profile. The installer downloads Strata and the GGUF shards separately and verifies their checksums.
 
