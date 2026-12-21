@@ -1,12 +1,12 @@
 # Qwen4 35B · Abliterated UD-Q5_K_XL Loop | ShaetherLm Kit for Strata on Windows
 
-Run SC117's Qwen4-35B-A3B Abliterated UD-Q5_K_XL locally with the **Loop** adapter. Windows kit **v1.1** uses **Control 0.1.87** from **Strata 0.2.36** and the unchanged **CUDA 13 q4-lite engine 0.1.84**.
+Run SC117's Qwen4-35B-A3B Abliterated UD-Q5_K_XL locally with the **Loop** adapter. Windows kit **v1.2** uses [Strata 0.2.37](https://github.com/Niko1221/Strata/releases/tag/v0.2.37) with **Control 0.1.89** and the **CUDA 13 q4-lite engine 0.1.89**.
 
-**[Get the Windows kit v1.1 from the ShaetherLm 1.6.3 release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.3)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.3/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.1.zip.sha)
+**[Get the Windows kit v1.2 from the ShaetherLm 1.6.3 release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.3)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.3/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.2.zip.sha)
 
 The Windows app is separate: [Download ShaetherLm 1.6.3](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.3/ShaetherLm.1.6.3.exe).
 
-In the release assets, select `ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.1.zip`. The ZIP contains the installer, launcher, Loop adapter and expert profile. The installer downloads Strata and the GGUF shards separately and verifies their checksums.
+In the release assets, select `ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.2.zip`. The ZIP contains the installer, launcher, Loop adapter and expert profile. The installer downloads Strata and the GGUF shards separately and verifies their checksums.
 
 ## RTX 5070 Ti test: 127K context · XHigh · Loop ×2
 
@@ -30,10 +30,10 @@ Sébast242 preferred ×2 for this model: ×3 sometimes led to overthinking and r
 | Performance (default) | 90,112 tokens | The default profile balances context and memory use. The 127K capture above uses a separate local configuration. |
 | Compatible | 8,192 tokens | More VRAM headroom and no fixed resident expert budget. If the default fails, stop Strata and run `INSTALL.cmd -Profile Compatible`, then `START.cmd`. |
 
-Both v1.1 profiles default to **Loop ×2** with reasoning enabled; non-thinking normally uses one pass. Check `q5.engine.log` for startup and inference diagnostics.
+Both v1.2 profiles default to **Loop ×2** with reasoning enabled; non-thinking normally uses one pass. Check `q5.engine.log` for startup and inference diagnostics.
 
 ### Upstream
 
-[SC117’s Q5 GGUF shards](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF/tree/f0341d188c5a9b7b1189705216afc071a94646c7/UD-Q5_K_XL) · [Strata 0.2.36 Control](https://github.com/Niko1221/Strata/releases/tag/v0.2.36) · [Strata 0.2.34 CUDA engine](https://github.com/Niko1221/Strata/releases/tag/v0.2.34) · [Strata Loop adapter](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata)
+[SC117’s Q5 GGUF shards](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF/tree/f0341d188c5a9b7b1189705216afc071a94646c7/UD-Q5_K_XL) · [Strata 0.2.37](https://github.com/Niko1221/Strata/releases/tag/v0.2.37) · [Strata Loop adapter](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata)
 
 Windows kit prepared by Sébast242.
