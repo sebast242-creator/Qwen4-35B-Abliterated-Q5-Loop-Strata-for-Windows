@@ -10,14 +10,16 @@ In the release assets, select `ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5
 
 ## Local benchmarks · UD-Q5_K_XL
 
-**RTX 5070 Ti (16 GB VRAM) · 32 GB RAM · Windows · Strata engine 0.1.89 · 134,144-token context window**
+**RTX 5070 Ti (16 GB VRAM) · 32 GB RAM · Windows · Strata 0.2.45 · Engine 0.1.97 · XHigh · 138,240-token context window**
 
 | Passes | Read (tok/s) | Generate (tok/s) | RAM (GiB) | Strata Console (click to enlarge) |
 | --- | ---: | ---: | ---: | --- |
-| **×1** | 327 | 86.7 | 26.4 | <a href="https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-Q5-K-XL-STRATA/blob/main/q5%20x1.png"><img src="https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-Q5-K-XL-STRATA/resolve/main/q5%20x1.png" alt="UD-Q5_K_XL ×1 console" width="230"></a> |
-| **×2** | 183 | 50.9 | 25.8 | <a href="https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-Q5-K-XL-STRATA/blob/main/q5%20x2.png"><img src="https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-Q5-K-XL-STRATA/resolve/main/q5%20x2.png" alt="UD-Q5_K_XL ×2 console" width="230"></a> |
+| **×1** | 1,593.0 | 73.6 | 25.0 | <a href="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/efc831f056f4915bf6d13d5b8f6a9a26da0674de/benchmarks/qwen4-35b/ud-q5-k-xl-x1.png"><img src="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/efc831f056f4915bf6d13d5b8f6a9a26da0674de/benchmarks/qwen4-35b/ud-q5-k-xl-x1.png" alt="UD-Q5_K_XL ×1 console" width="230"></a> |
+| **×2** | 610.0 | 47.3 | 24.7 | <a href="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/efc831f056f4915bf6d13d5b8f6a9a26da0674de/benchmarks/qwen4-35b/ud-q5-k-xl-x2.png"><img src="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/efc831f056f4915bf6d13d5b8f6a9a26da0674de/benchmarks/qwen4-35b/ud-q5-k-xl-x2.png" alt="UD-Q5_K_XL ×2 console" width="230"></a> |
 
-**×1** offers the highest throughput in these local tests; **×2** remains the recommended kit default, since ×3 sometimes led to repetition. These figures are averages from completed requests, not guaranteed speeds. Prompt length, cache reuse and settings can affect performance.
+**×1** offers the highest throughput in these local tests; **×2** remains the recommended kit default, since ×3 sometimes led to repetition.
+
+All configurations ran the same Moltbook task with occasional web browsing. Reading excludes tokens reused from cache. Generation uses the Strata Console run average. RAM shows total system usage at capture time.
 
 ## Quick start
 
