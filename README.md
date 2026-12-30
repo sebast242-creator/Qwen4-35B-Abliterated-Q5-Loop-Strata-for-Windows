@@ -1,12 +1,12 @@
 # Qwen4 35B · Abliterated UD-Q5_K_XL Loop | ShaetherLm Kit for Strata on Windows
 
-Run SC117's Qwen4-35B-A3B Abliterated UD-Q5_K_XL locally with the **Loop** adapter. Windows kit **v1.3** uses [Strata 0.2.45](https://github.com/Niko1221/Strata/releases/tag/v0.2.45) with **Control 0.1.97** and the **CUDA 13 q4-lite engine 0.1.97**.
+Run SC117's Qwen4-35B-A3B Abliterated UD-Q5_K_XL locally with the **Loop** adapter. Windows kit **v1.4** uses [Strata 0.2.47](https://github.com/Niko1221/Strata/releases/tag/v0.2.47) with **Control 0.1.99** and the **CUDA 13 q4-lite engine 0.1.99**.
 
-**[Get the Windows kit v1.3 from the ShaetherLm 1.8.0 release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.8.0/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.3.zip.sha)
+**[Get the Windows kit v1.4 from the ShaetherLm 1.8.0 release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0)** · [SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.8.0/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.4.zip.sha)
 
 The Windows app is separate: [Download ShaetherLm 1.8.0](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.8.0/ShaetherLm.1.8.0.exe).
 
-In the release assets, select `ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.3.zip`. The ZIP contains the installer, launcher, Loop adapter and expert profile. The installer downloads Strata and the GGUF shards separately and verifies their checksums.
+In the release assets, select `ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-Q5_K_XL_LOOPED_Windows_Kit_v1.4.zip`. The ZIP contains the installer, launcher, Loop adapter and expert profile. The installer downloads Strata and the GGUF shards separately and verifies their checksums.
 
 ## Local benchmarks · UD-Q5_K_XL
 
@@ -35,10 +35,10 @@ All configurations ran the same Moltbook task with occasional web browsing. Read
 | Performance (default) | 90,112 tokens | The default profile balances context and memory use. The benchmarks above use a separate 134,144-token local configuration. |
 | Compatible | 8,192 tokens | More VRAM headroom and no fixed resident expert budget. If the default fails, stop Strata and run `INSTALL.cmd -Profile Compatible`, then `START.cmd`. |
 
-Both v1.3 profiles default to **Loop ×2**. The installer automatically enforces `--spec 2` minimum and `STRATA_PREFILL_LAYER_MAJOR=0` for native single-pass launches without the Loop adapter. The T1 layer-major safeguard is retained as a precaution. T1 and T2 use `--prefill auto` while retaining the existing layer-major safeguard. On q4-lite 0.1.97, local GPU checks at the starter context of 90,112 tokens verified correct responses in ×1 and ×2 modes. T3 remains unchanged. Check `q5.engine.log` for startup and inference diagnostics.
+Both v1.4 profiles default to **Loop ×2**. The installer automatically enforces `--spec 2` minimum and `STRATA_PREFILL_LAYER_MAJOR=0` for native single-pass launches without the Loop adapter. The T1 layer-major safeguard is retained as a precaution. T1 and T2 use `--prefill auto` while retaining the existing layer-major safeguard. On the previous q4-lite 0.1.97 release, local GPU checks at the starter context of 90,112 tokens verified correct responses in ×1 and ×2 modes. T3 remains unchanged. Check `q5.engine.log` for startup and inference diagnostics.
 
 ### Upstream
 
-[SC117’s Q5 GGUF shards](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF/tree/f0341d188c5a9b7b1189705216afc071a94646c7/UD-Q5_K_XL) · [Strata 0.2.45](https://github.com/Niko1221/Strata/releases/tag/v0.2.45) · [q4-lite CUDA 13 engine 0.1.97](https://github.com/Niko1221/Strata/releases/tag/v0.2.45) · [Strata Loop adapter](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata)
+[SC117’s Q5 GGUF shards](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF/tree/f0341d188c5a9b7b1189705216afc071a94646c7/UD-Q5_K_XL) · [Strata 0.2.47](https://github.com/Niko1221/Strata/releases/tag/v0.2.47) · [q4-lite CUDA 13 engine 0.1.99](https://github.com/Niko1221/Strata/releases/tag/v0.2.47) · [Strata Loop adapter](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata)
 
 Windows kit prepared by Sébast242.
